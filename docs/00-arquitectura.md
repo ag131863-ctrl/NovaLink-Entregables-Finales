@@ -7,4 +7,4 @@ La red representa una empresa multisede con HQ en Santo Domingo y sucursales en 
 VLAN, VTP, EtherChannel, STP, HSRP, OSPFv2 multiárea, GRE/IPsec, NAT/PAT, DHCP, ACL y automatización SSH.
 
 ## Estado
-Implementación parcial. El informe ejecutivo señala DHCP/PAT en HQ, NAT estática del servidor web con conexión TCP/80 probada desde ISP-R1 y automatización SSH acreditada para R1-CORE. Persisten incidencias y validaciones pendientes. Consultar estado-y-pendientes.md y pruebas.md.
+Implementación parcial. El informe ejecutivo señala DHCP/PAT en HQ, NAT estática del servidor web con conexión TCP/80 probada desde ISP-R1 y automatización SSH acreditada para R1-CORE. Persisten incidencias y validaciones pendientes. Consultar [estado y pendientes](estado-y-pendientes.md) y [pruebas y evidencias](08-pruebas-y-evidencias.md).
