@@ -1,1 +1,55 @@
-Respaldo SSH sanitizado de R1-CORE del 05-12-2026. El archivo original completo se mantiene en el paquete fuente del equipo; este repositorio separa los fragmentos nuevos para evitar confundir fechas. Las credenciales, hashes y claves se deben mantener ocultos. Consultar el ZIP fuente local para el contenido completo.
+RESPALDO SSH R1-CORE — EXTRACTO TÉCNICO SANITIZADO
+Fuente: R1-CORE_2026-12-05_19-29-40(2).txt, aportado por el equipo.
+Nota: el archivo fuente completo contiene secretos; NO se publica íntegro.
+Se verificó que incluye show ip interface brief, show ip route, show ip ospf neighbor y show running-config.
+
+INTERFACES ACTIVAS (up/up)
+Ethernet0/0 172.16.10.165
+Ethernet0/1 172.16.10.169
+Ethernet0/2 128.0.0.2
+Ethernet0/3 128.0.0.5
+Serial3/0 172.16.10.161
+Tunnel10 172.16.10.177
+Tunnel20 172.16.10.173
+
+VECINOS OSPF OBSERVADOS
+10.10.10.2 FULL/DR 172.16.10.170 Ethernet0/1
+10.10.10.1 FULL/DR 172.16.10.166 Ethernet0/0
+2.2.2.2 FULL/- 172.16.10.162 Serial3/0
+
+RUTAS REPRESENTATIVAS
+S* 0.0.0.0/0 via 128.0.0.1
+S 8.8.8.8/32 via 128.0.0.6
+O IA 172.16.9.0/25 via 172.16.10.162 Serial3/0
+O IA 172.16.9.128/25 via 172.16.10.162 Serial3/0
+O IA 172.16.10.0/26 via 172.16.10.162 Serial3/0
+
+CONFIGURACIÓN VERIFICADA
+hostname R1-CORE
+ip domain name novalink.com.do
+ip ssh version 2
+ipv6 unicast-routing
+router ospf 10
+ router-id 1.1.1.1
+ network 172.16.10.160 0.0.0.3 area 0
+ network 172.16.10.164 0.0.0.3 area 0
+ network 172.16.10.168 0.0.0.3 area 0
+ default-information originate
+ip nat inside source list NAT-EMPRESA interface Ethernet0/3 overload
+ip access-list standard NAT-EMPRESA
+ permit 172.16.0.0 0.0.255.255
+ip route 0.0.0.0 0.0.0.0 128.0.0.1
+interface Tunnel10
+ description GRE-HQ-SANTIAGO
+ ip address 172.16.10.177 255.255.255.252
+ tunnel protection ipsec profile VPN-GRE
+interface Tunnel20
+ description GRE-HACIA-LA-ROMANA
+ ip address 172.16.10.173 255.255.255.252
+ tunnel protection ipsec profile VPN-GRE
+
+DATOS SENSIBLES OMITIDOS
+- Hash del usuario de automatización.
+- Dos claves precompartidas ISAKMP/IPsec.
+El respaldo original NO debe publicarse sin eliminar esos secretos.
+Este extracto acredita el estado mostrado por la sesión, no prueba conectividad extremo a extremo ni ejecución posterior del script corregido.
