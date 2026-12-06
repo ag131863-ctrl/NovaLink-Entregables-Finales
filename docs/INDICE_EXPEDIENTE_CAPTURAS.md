@@ -2,7 +2,7 @@
 
 **Documento fuente:** `Expediente_Evidencias_Tecnicas_NovaLink_Equipo6_Con_28_Capturas.docx` (con 28 imágenes incrustadas).
 
-**Estado de publicación:** este índice está publicado en GitHub; **el archivo DOCX y las 28 imágenes individuales aún deben cargarse como archivos binarios**. No se consideran presentes en GitHub hasta verificar su subida.
+**Estado de publicación:** el índice y el [documento Word con 28 capturas incrustadas](Expediente_Evidencias_Tecnicas_NovaLink_Equipo6_Con_28_Capturas.docx) están publicados y verificados en GitHub. **Las 28 capturas como archivos de imagen individuales siguen pendientes de carga** en `capturas/`.
 
 ## Distribución del expediente
 
