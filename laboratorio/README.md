@@ -1,24 +1,31 @@
 # Laboratorio PNETLab — NovaLink
 
-## Topología incorporada
+## Exportación de topología publicada
 
-- [PRODUCTO_10_Topologia_Sin_Configs.unl.gz](PRODUCTO_10_Topologia_Sin_Configs.unl.gz): archivo **GZIP** que contiene una topología PNETLab `.unl` con **29 nodos y 36 redes**. Se generó desde la exportación aportada por el equipo el 06-12-2026.
-- [Diagrama SVG](../img/topologia/PRODUCTO_10_topologia_derivada.svg): representación visual derivada de las coordenadas y enlaces del mismo archivo.
+**Archivo principal:** [NovaLink_Topologia_PNETLab_Sin_Configuraciones_Sensibles.zip](NovaLink_Topologia_PNETLab_Sin_Configuraciones_Sensibles.zip)
 
-**Seguridad y alcance:** la exportación original incluye configuraciones incrustadas de equipos y material de claves de IPsec. Por seguridad, en la versión publicada se quitaron todos los atributos `config_data` y `config_script`, y se desactivó la importación automática de configuraciones. También se omitieron los objetos gráficos incrustados (imagen y textos) para reducir el tamaño. **No es el ZIP original completo** y no contiene las configuraciones de dispositivos.
+- Contiene `PRODUCTO 10.unl`, derivado del ZIP PNETLab proporcionado por el equipo el 06-12-2026.
+- Conserva **29 nodos**, **36 redes**, interfaces, enlaces, posiciones y objetos gráficos originales de la topología.
+- La imagen de fondo y los textos gráficos del laboratorio se conservan.
+- Se eliminaron los atributos `config_data` y `config_script` de todos los nodos y se estableció `config="0"` para **evitar publicar configuraciones y claves incrustadas**.
 
-### Cómo recuperar el archivo `.unl`
+**Advertencia:** esta es una exportación **sanitizada** y no contiene las configuraciones de routers/switches del ZIP original. La reimportación y la operación funcional en PNETLab **no se han validado**. La exportación tampoco contiene por sí sola los datos persistentes del contenedor Docker.
 
-En Linux/macOS:
+## Alternativa ligera
+
+[PRODUCTO_10_Topologia_Sin_Configs.unl.gz](PRODUCTO_10_Topologia_Sin_Configs.unl.gz): versión GZIP ligera del archivo `.unl`, sin configuraciones ni objetos gráficos incrustados.
+
+Para descomprimirla en Linux/macOS:
 
 ```bash
 gzip -dk PRODUCTO_10_Topologia_Sin_Configs.unl.gz
 ```
 
-En Windows, extraer el archivo con 7-Zip para obtener `PRODUCTO_10_Topologia_Sin_Configs.unl`.
+En Windows puede extraerse con 7-Zip.
 
-El resultado conserva nodos, interfaces, conexiones y redes para documentación; la **reimportación funcional en PNETLab no ha sido verificada**.
+## Diagrama y captura
 
-### Exportación completa
+- [Captura real de la topología](../img/topologia/NovaLink_Topologia_Completa_Captura_05-12-2026.png)
+- [Diagrama SVG derivado de los enlaces](../img/topologia/PRODUCTO_10_topologia_derivada.svg)
 
-El ZIP aportado por el equipo contenía `PRODUCTO 10.unl` (29 nodos: 17 IOL, 11 VPCS y 1 Docker). La exportación no contiene por sí sola los datos persistentes del contenedor Docker. Antes de publicar una exportación completa se deben revisar y sanitizar las claves y credenciales de sus configuraciones.
+La captura está fechada por su nombre de archivo (05-12-2026) y no demuestra por sí sola que el laboratorio haya sido reimportado o validado el 06-12-2026.
