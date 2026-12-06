@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="930" viewBox="-65 -55 3070 1870">
+<title>NovaLink Comercial - Topologia derivada del archivo PRODUCTO 10.unl</title>
+<desc>29 nodos y 36 redes identificados en el archivo de laboratorio PNETLab. Diagrama reconstruido desde coordenadas y conexiones del XML; no es una captura de pantalla ni prueba de funcionamiento.</desc>
+<rect x="-65" y="-55" width="3070" height="1870" fill="#f7fafc"/>
+<rect x="-25" y="125" width="1580" height="1640" rx="35" fill="#e9f3ff" stroke="#bfdbfe" stroke-width="3"/>
+<rect x="1750" y="40" width="1210" height="740" rx="35" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="3"/>
+<rect x="1750" y="800" width="1210" height="870" rx="35" fill="#fff7ed" stroke="#fed7aa" stroke-width="3"/>
+<g font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#164e63">
+<text x="45" y="175">SANTO DOMINGO · HQ</text><text x="1800" y="100">SANTIAGO</text><text x="1800" y="855">LA ROMANA</text></g>
+<g stroke="#0e7490" stroke-width="5" opacity=".52" fill="none"><path d="M479 435 L458 654"/>
+<path d="M479 435 L674 432"/>
+<path d="M479 435 L137 441"/>
+<path d="M98 702 L458 654"/>
+<path d="M98 702 L59 1053"/>
+<path d="M98 702 L209 1047"/>
+<path d="M1289 966 L902 651"/>
+<path d="M1289 966 L521 954"/>
+<path d="M1299 966 L531 954"/>
+<path d="M1309 966 L541 954"/>
+<path d="M1289 966 L545 1326"/>
+<path d="M1289 966 L902 1335"/>
+<path d="M1289 966 L1229 1314"/>
+<path d="M521 954 L902 651"/>
+<path d="M521 954 L545 1326"/>
+<path d="M521 954 L902 1335"/>
+<path d="M521 954 L1229 1314"/>
+<path d="M1229 1314 L1295 1641"/>
+<path d="M902 1335 L965 1644"/>
+<path d="M545 1326 L575 1653"/>
+<path d="M902 651 L923 210"/>
+<path d="M902 651 L1913 690"/>
+<path d="M1913 690 L1874 330"/>
+<path d="M1913 690 L1889 1152"/>
+<path d="M1874 330 L2294 516"/>
+<path d="M1874 330 L2294 192"/>
+<path d="M1889 1152 L2411 1161"/>
+<path d="M2741 327 L2294 516"/>
+<path d="M2741 327 L2294 192"/>
+<path d="M2741 327 L2771 630"/>
+<path d="M2741 327 L2759 108"/>
+<path d="M2294 516 L2294 192"/>
+<path d="M2411 1161 L2756 1185"/>
+<path d="M2411 1161 L2426 888"/>
+<path d="M2411 1161 L2447 1452"/></g>
+<g font-family="Arial, sans-serif" text-anchor="middle"><g transform="translate(489,435)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#047857" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">SW</text></g>
+<g transform="translate(108,702)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#047857" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">SWA13</text></g>
+<g transform="translate(1299,966)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#047857" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">SWM2</text></g>
+<g transform="translate(531,954)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#047857" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">SWM1</text></g>
+<g transform="translate(1239,1314)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#047857" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">SWAC3</text></g>
+<g transform="translate(912,1335)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#047857" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">SWAC2</text></g>
+<g transform="translate(555,1326)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#047857" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">SWAC1</text></g>
+<g transform="translate(468,654)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#0369a1" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">R2</text></g>
+<g transform="translate(912,651)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#0369a1" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">R1-CORE</text></g>
+<g transform="translate(69,1053)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#475569" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">ACA1</text></g>
+<g transform="translate(219,1047)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#475569" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">FIN1</text></g>
+<g transform="translate(585,1653)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#475569" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">DOC1</text></g>
+<g transform="translate(975,1644)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#475569" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">EST1</text></g>
+<g transform="translate(1305,1641)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#475569" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">GEST1</text></g>
+<g transform="translate(684,432)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#475569" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">Servidor</text></g>
+<g transform="translate(933,210)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#0369a1" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">ISP</text></g>
+<g transform="translate(1923,690)"><rect x="-67.5" y="-27" width="135" height="54" rx="13" fill="#0369a1" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">ISP-R1</text></g>
+<g transform="translate(1884,330)"><rect x="-77.5" y="-27" width="155" height="54" rx="13" fill="#0369a1" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">R-SANTIAGO</text></g>
+<g transform="translate(1899,1152)"><rect x="-83.5" y="-27" width="167" height="54" rx="13" fill="#0369a1" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">R-LA ROMANA</text></g>
+<g transform="translate(2751,327)"><rect x="-101.5" y="-27" width="203" height="54" rx="13" fill="#047857" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">SWAC-SANTIAGO1</text></g>
+<g transform="translate(2304,516)"><rect x="-95.5" y="-27" width="191" height="54" rx="13" fill="#047857" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">SWM-SANTIAGO1</text></g>
+<g transform="translate(2304,192)"><rect x="-95.5" y="-27" width="191" height="54" rx="13" fill="#047857" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">SWM-SANTIAGO2</text></g>
+<g transform="translate(2781,630)"><rect x="-119.5" y="-27" width="239" height="54" rx="13" fill="#475569" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="18" font-weight="bold">PC-SANTIAGO-ADMIN</text></g>
+<g transform="translate(2769,108)"><rect x="-113.5" y="-27" width="227" height="54" rx="13" fill="#475569" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">PC-SANTIAGO-OPER</text></g>
+<g transform="translate(2421,1161)"><rect x="-83.5" y="-27" width="167" height="54" rx="13" fill="#047857" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">sw-LAROMANA</text></g>
+<g transform="translate(2436,888)"><rect x="-113.5" y="-27" width="227" height="54" rx="13" fill="#475569" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">PC-LAROMANA-OPER</text></g>
+<g transform="translate(2766,1185)"><rect x="-119.5" y="-27" width="239" height="54" rx="13" fill="#475569" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="18" font-weight="bold">PC-LAROMANA-ADMIN</text></g>
+<g transform="translate(2457,1452)"><rect x="-95.5" y="-27" width="191" height="54" rx="13" fill="#475569" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">PC-ROMANA-TEC</text></g>
+<g transform="translate(147,441)"><rect x="-89.5" y="-27" width="179" height="54" rx="13" fill="#b45309" stroke="#fff" stroke-width="3"/><text y="7" fill="white" font-size="22" font-weight="bold">SRV-PRINCIPA</text></g></g>
+<rect x="100" y="1778" width="2750" height="56" rx="12" fill="#e2e8f0"/>
+<text x="130" y="1814" fill="#334155" font-family="Arial,sans-serif" font-size="23">Diagrama derivado del XML PNETLab (PRODUCTO 10.unl) · 29 nodos · 36 redes · No sustituye la exportacion original ni valida conectividad</text>
+</svg>
