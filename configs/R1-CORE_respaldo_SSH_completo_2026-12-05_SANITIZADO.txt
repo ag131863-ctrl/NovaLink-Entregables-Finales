@@ -1,0 +1,346 @@
+RESPALDO SSH HISTORICO - SANITIZADO
+Origen: captura de comandos de R1-CORE del 05-12-2026. Credenciales eliminadas.
+
+AVISO: ACCESO SOLO A PERSONAL AUTORIZADO-EQUIPO6R1-CORE#terminal length 0
+R1-CORE#show ip interface brief
+Interface                  IP-Address      OK? Method Status                Protocol
+Ethernet0/0                172.16.10.165   YES TFTP   up                    up      
+Ethernet0/1                172.16.10.169   YES TFTP   up                    up      
+Ethernet0/2                128.0.0.2       YES TFTP   up                    up      
+Ethernet0/3                128.0.0.5       YES TFTP   up                    up      
+Ethernet1/0                unassigned      YES TFTP   administratively down down    
+Ethernet1/1                unassigned      YES TFTP   administratively down down    
+Ethernet1/2                unassigned      YES TFTP   administratively down down    
+Ethernet1/3                unassigned      YES TFTP   administratively down down    
+Ethernet2/0                unassigned      YES TFTP   administratively down down    
+Ethernet2/1                unassigned      YES TFTP   administratively down down    
+Ethernet2/2                unassigned      YES TFTP   administratively down down    
+Ethernet2/3                unassigned      YES TFTP   administratively down down    
+Serial3/0                  172.16.10.161   YES TFTP   up                    up      
+Serial3/1                  unassigned      YES TFTP   administratively down down    
+Serial3/2                  unassigned      YES TFTP   administratively down down    
+Serial3/3                  unassigned      YES TFTP   administratively down down    
+Serial4/0                  unassigned      YES TFTP   administratively down down    
+Serial4/1                  unassigned      YES TFTP   administratively down down    
+Serial4/2                  unassigned      YES TFTP   administratively down down    
+Serial4/3                  unassigned      YES TFTP   administratively down down    
+NVI0                       172.16.10.165   YES unset  up                    up      
+Tunnel10                   172.16.10.177   YES TFTP   up                    up      
+Tunnel20                   172.16.10.173   YES TFTP   up                    up      
+R1-CORE#show ip route
+Codes: L - local, C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route, H - NHRP, l - LISP
+       a - application route
+       + - replicated route, % - next hop override
+
+Gateway of last resort is 128.0.0.1 to network 0.0.0.0
+
+S*    0.0.0.0/0 [1/0] via 128.0.0.1
+      8.0.0.0/32 is subnetted, 1 subnets
+S        8.8.8.8 [1/0] via 128.0.0.6
+      128.0.0.0/16 is variably subnetted, 6 subnets, 2 masks
+C        128.0.0.0/30 is directly connected, Ethernet0/2
+L        128.0.0.2/32 is directly connected, Ethernet0/2
+C        128.0.0.4/30 is directly connected, Ethernet0/3
+L        128.0.0.5/32 is directly connected, Ethernet0/3
+S        128.0.0.8/30 [1/0] via 128.0.0.6
+S        128.0.0.12/30 [1/0] via 128.0.0.6
+      172.16.0.0/16 is variably subnetted, 13 subnets, 4 masks
+O IA     172.16.9.0/25 [110/74] via 172.16.10.162, 00:54:28, Serial3/0
+O IA     172.16.9.128/25 [110/74] via 172.16.10.162, 00:54:28, Serial3/0
+O IA     172.16.10.0/26 [110/74] via 172.16.10.162, 00:54:28, Serial3/0
+C        172.16.10.160/30 is directly connected, Serial3/0
+L        172.16.10.161/32 is directly connected, Serial3/0
+C        172.16.10.164/30 is directly connected, Ethernet0/0
+L        172.16.10.165/32 is directly connected, Ethernet0/0
+C        172.16.10.168/30 is directly connected, Ethernet0/1
+L        172.16.10.169/32 is directly connected, Ethernet0/1
+C        172.16.10.172/30 is directly connected, Tunnel20
+L        172.16.10.173/32 is directly connected, Tunnel20
+C        172.16.10.176/30 is directly connected, Tunnel10
+L        172.16.10.177/32 is directly connected, Tunnel10
+R1-CORE#show ip ospf neighbor
+
+Neighbor ID     Pri   State           Dead Time   Address         Interface
+10.10.10.2        1   FULL/DR         00:00:36    172.16.10.170   Ethernet0/1
+10.10.10.1        1   FULL/DR         00:00:36    172.16.10.166   Ethernet0/0
+2.2.2.2           0   FULL/  -        00:00:39    172.16.10.162   Serial3/0
+R1-CORE#show running-config
+Building configuration...
+
+Current configuration : 4580 bytes
+!
+! Last configuration change at 19:03:10 UTC Sat Dec 5 2026
+!
+version 15.4
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+!
+hostname R1-CORE
+!
+boot-start-marker
+boot-end-marker
+!
+!
+!
+no aaa new-model
+mmi polling-interval 60
+no mmi auto-configure
+no mmi pvc
+mmi snmp-timeout 180
+!
+!
+!
+!
+!
+!
+!
+!
+
+
+!
+ip dhcp excluded-address 172.16.8.1 172.16.8.20
+ip dhcp excluded-address 172.16.0.1 172.16.0.20
+ip dhcp excluded-address 172.16.10.65 172.16.10.70
+!
+ip dhcp pool VLAN10-DOCENTES
+ network 172.16.8.0 255.255.255.0
+ default-router 172.16.8.1 
+ dns-server 8.8.8.8 
+ domain-name empresa.com.do
+!
+ip dhcp pool VLAN20-ESTUDIANTES
+ network 172.16.0.0 255.255.248.0
+ default-router 172.16.0.1 
+ dns-server 8.8.8.8 
+ domain-name empresa.com.do
+!
+ip dhcp pool VLAN30-GESTION
+ network 172.16.10.64 255.255.255.224
+ default-router 172.16.10.65 
+ dns-server 8.8.8.8 
+ domain-name empresa.com.do
+!
+!
+!
+ip domain name novalink.com.do
+ip cef
+ipv6 unicast-routing
+ipv6 cef
+!
+multilink bundle-name authenticated
+!
+!
+!
+!
+!
+!
+!
+!
+username automatizacion privilege 15 secret 5 [REDACTADO_HASH]
+!
+redundancy
+!
+!
+ip ssh version 2
+! 
+!
+!
+!
+!
+crypto isakmp policy 10
+ encr aes 256
+ authentication pre-share
+ group 14
+crypto isakmp key [REDACTADO_CLAVE_PSK] address 128.0.0.14     
+crypto isakmp key [REDACTADO_CLAVE_PSK] address 128.0.0.10     
+!
+!
+crypto ipsec transform-set VPN-TRANSFORM esp-aes 256 esp-sha-hmac 
+ mode transport
+!
+crypto ipsec profile VPN-GRE
+ set transform-set VPN-TRANSFORM 
+!
+!
+!
+!
+!
+!
+!
+interface Tunnel10
+ description GRE-HQ-SANTIAGO
+ ip address 172.16.10.177 255.255.255.252
+ ip ospf network point-to-point
+ ip ospf 10 area 0
+ tunnel source Ethernet0/3
+ tunnel destination 128.0.0.10
+ tunnel protection ipsec profile VPN-GRE
+!
+interface Tunnel20
+ description GRE-HACIA-LA-ROMANA
+ ip address 172.16.10.173 255.255.255.252
+ ip ospf network point-to-point
+ ip ospf 10 area 0
+ tunnel source Ethernet0/3
+ tunnel destination 128.0.0.14
+ tunnel protection ipsec profile VPN-GRE
+!
+interface Ethernet0/0
+ description ENLACE_ENRUTADO_A_SWM1
+ ip address 172.16.10.165 255.255.255.252
+ ip nat inside
+ ip virtual-reassembly in
+ ipv6 address 2001:25:26:FD::1/64
+ ipv6 ospf 10 area 0
+!
+interface Ethernet0/1
+ description ENLACE_ENRUTADO_A_SWM2
+ ip address 172.16.10.169 255.255.255.252
+ ip nat inside
+ ip virtual-reassembly in
+ ipv6 address 2001:25:26:FE::1/64
+ ipv6 ospf 10 area 0
+!
+interface Ethernet0/2
+ description ENLACE_A_ISP
+ ip address 128.0.0.2 255.255.255.252
+!
+interface Ethernet0/3
+ description ENLACE-A-ISP-R1
+ ip address 128.0.0.5 255.255.255.252
+ ip nat outside
+ ip virtual-reassembly in
+!
+interface Ethernet1/0
+ no ip address
+ shutdown
+!
+interface Ethernet1/1
+ no ip address
+ shutdown
+!
+interface Ethernet1/2
+ no ip address
+ shutdown
+!
+interface Ethernet1/3
+ no ip address
+ shutdown
+!
+interface Ethernet2/0
+ no ip address
+ shutdown
+!
+interface Ethernet2/1
+ no ip address
+ shutdown
+!
+interface Ethernet2/2
+ no ip address
+ shutdown
+!
+interface Ethernet2/3
+ no ip address
+ shutdown
+!
+interface Serial3/0
+ description P2P_A_R2
+ ip address 172.16.10.161 255.255.255.252
+ ip nat inside
+ ip virtual-reassembly in
+ ipv6 address 2001:25:26:FF::1/64
+ ipv6 ospf 10 area 0
+ serial restart-delay 0
+!
+interface Serial3/1
+ no ip address
+ shutdown
+ serial restart-delay 0
+!
+interface Serial3/2
+ no ip address
+ shutdown
+ serial restart-delay 0
+!
+interface Serial3/3
+ no ip address
+ shutdown
+ serial restart-delay 0
+!
+interface Serial4/0
+ no ip address
+ shutdown
+ serial restart-delay 0
+!
+interface Serial4/1
+ no ip address
+ shutdown
+ serial restart-delay 0
+!
+interface Serial4/2
+ no ip address
+ shutdown
+ serial restart-delay 0
+!
+interface Serial4/3
+ no ip address
+ shutdown
+ serial restart-delay 0
+!
+router ospf 10
+ router-id 1.1.1.1
+ network 172.16.10.160 0.0.0.3 area 0
+ network 172.16.10.164 0.0.0.3 area 0
+ network 172.16.10.168 0.0.0.3 area 0
+ maximum-paths 1
+ default-information originate
+!
+ip forward-protocol nd
+!
+!
+no ip http server
+no ip http secure-server
+ip nat inside source list NAT-EMPRESA interface Ethernet0/3 overload
+ip route 0.0.0.0 0.0.0.0 128.0.0.1
+ip route 8.8.8.8 255.255.255.255 128.0.0.6
+ip route 128.0.0.8 255.255.255.252 128.0.0.6
+ip route 128.0.0.12 255.255.255.252 128.0.0.6
+!
+ip access-list standard NAT-EMPRESA
+ permit 172.16.0.0 0.0.255.255
+!
+ipv6 router ospf 10
+ router-id 1.1.1.1
+!
+!
+!
+!
+control-plane
+!
+!
+!
+!
+!
+!
+!
+banner motd ^CAVISO: ACCESO SOLO A PERSONAL AUTORIZADO-EQUIPO6^C
+!
+line con 0
+ logging synchronous
+line aux 0
+line vty 0 4
+ exec-timeout 5 0
+ login local
+ transport input ssh
+!
+!
+end
+
+R1-CORE#exit
